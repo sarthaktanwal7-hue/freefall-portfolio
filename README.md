@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Freefall
 
 A single-page portfolio for an independent designer, told as one fall. Scrolling drives everything: two films play frame by frame under your scroll, type flies past in 3D, and the story ends at a door you walk through to get in touch.
@@ -66,3 +67,6 @@ python -I showcase/composite.py
 ```
 
 Recording takes about 10 minutes and compositing about 15. They produce `showcase/freefall-showcase.mp4` and a flat 1650×900 copy, `showcase/freefall-screen.mp4`. The flat copy is not committed because it is larger than GitHub's 100 MB limit. If Chrome is not in its default location, set the `CHROME` environment variable to its path. The walkthrough's scroll and cursor path is scripted in `record.mjs`, so adjust it there if you change the page layout.
+=======
+# freefall-portfolio
+>>>>>>> 39c0a1ec05839df8b7958f1dbe6ca59b7e8f29d7
