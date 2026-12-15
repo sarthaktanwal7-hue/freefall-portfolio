@@ -8,3 +8,4 @@ showcase/_seg*
 __pycache__/
 
 .claude/
+.DS_Store
